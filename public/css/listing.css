@@ -1,0 +1,8 @@
+.section-hero .wrapper {
+    position: absolute;
+    width: 100%;
+}
+
+.banner-title {
+    margin-top: 0 !important;
+}

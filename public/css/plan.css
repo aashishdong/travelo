@@ -1,0 +1,391 @@
+#msform #progressbar img {
+  width: 14px;
+}
+.plan-trip-img i {
+  font-size: 60px;
+  transition: 0.4s;
+}
+
+.how-traveling .col-lg-3 {
+  transition: 0.4s;
+  cursor: pointer;
+  /* padding: 30px; */
+}
+.how-traveling .col-lg-3 .how-traveling-wrapper {
+  box-shadow: rgb(149 157 165 / 20%) 0px 8px 24px;
+  transition: 0.4s;
+  cursor: pointer;
+  padding: 30px;
+  /* box-shadow: 0 0 5px #999; */
+}
+.how-traveling .col-lg-3 .how-traveling-wrapper:hover {
+  background-color: #ff8514;
+}
+.how-traveling .col-lg-3:hover .plan-trip-img i {
+  color: #fff;
+}
+.how-traveling .col-lg-3:hover .plan-trip-img p {
+  color: #fff;
+}
+
+.how-traveling .plan-trip-img {
+  width: 60px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  height: 100%;
+}
+
+.how-traveling .plan-trip-img p {
+  color: #000;
+  text-align: center;
+  padding-top: 20px;
+  font-weight: 600;
+  transition: 0.4s;
+}
+.how-traveling,
+.arrival-date,
+.accommodation-type {
+  margin-top: 20px;
+}
+.how-traveling,
+.arrival-date,
+.accommodation-type h2 {
+  color: #000;
+  text-align: center;
+  /* padding-bottom: 40px; */
+}
+
+.arrival-date .col-lg-4 {
+  transition: 0.4s;
+  cursor: pointer;
+  padding: 30px;
+  margin-top: 40px;
+}
+.arrival-date .col-lg-4:hover {
+  background-color: #ff8514;
+}
+.arrival-date .col-lg-3 {
+  text-align: left;
+}
+.form-card {
+  padding: 0 80px;
+}
+.arrival-date .plan-trip-img {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.arrival-date input {
+  font-size: 16px;
+  padding: 10px 20px;
+  width: 100%;
+}
+
+.arrival-date .plan-trip-img img {
+  width: 60px;
+}
+.arrival-date .plan-trip-img p {
+  color: #000;
+  text-align: center;
+  margin-left: 20px;
+  font-weight: 600;
+  margin-bottom: 0 !important;
+}
+
+.checkbox.checkbox-wrap input {
+  height: 15px;
+  position: absolute;
+  left: 26px;
+  top: 39%;
+}
+.content-inside-wrap .radio-wrap input,
+.content-inside-wrap .checkbox-wrap input {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+}
+.checkbox-wrap input:not(:checked) ~ .inside {
+  border-color: #e0e0e0 !important;
+  background-color: #fff !important;
+}
+
+.checkbox.checkbox-wrap .inside {
+  padding: 0 20px !important;
+  text-align: left;
+  margin: 10px 0 !important;
+}
+.checkbox.checkbox-wrap .inside h6 {
+  margin-top: 16px;
+  margin-left: 20px;
+}
+.circle.radio-wrap .inside,
+.checkbox.checkbox-wrap .inside {
+  background-color: #fff;
+  height: 50px;
+  padding: 0 35px;
+  border: 1px solid #e0e0e0;
+}
+.arrival-date .select-buttons {
+  margin-top: 40px;
+}
+.select-buttons {
+  /* visibility: hidden;
+    opacity: 0;
+    height: 0;
+    transition: 0.4s; */
+  /* margin-left: 80px; */
+  display: none;
+}
+.select-buttons label {
+  font-size: 18px;
+}
+.select-buttons.show {
+  display: flex;
+}
+.how-traveling .col-lg-3 {
+  text-align: left;
+}
+.how-traveling .how-traveling-wrapper.bg {
+  background-color: #ff8514;
+}
+.how-traveling .row .col-lg-3 i {
+  transition: 0.4s;
+}
+.how-traveling .row .col-lg-3:hover i {
+  color: #fff;
+}
+.how-traveling .row .how-traveling-wrapper.bg i {
+  color: #fff;
+}
+.how-traveling .row .col-lg-3 p {
+  transition: 0.4s;
+}
+.how-traveling .row .col-lg-3:hover p {
+  color: #fff;
+}
+.how-traveling .row .how-traveling-wrapper.bg p {
+  color: #fff;
+}
+.form-card.how-traveling select {
+  border: 1px solid #ced4da !important;
+  margin-left: 0;
+}
+/* .how-traveling .select-buttons label {
+  position: absolute;
+  top: -30px;
+  left: 0;
+} */
+
+/*  */
+.arrival-date .row .col-lg-4 i {
+  transition: 0.4s;
+}
+.arrival-date .row .col-lg-4:hover i {
+  color: #fff;
+}
+.arrival-date .row .col-lg-4.bg i {
+  color: #fff;
+}
+.arrival-date .row .col-lg-4 p {
+  transition: 0.4s;
+}
+.arrival-date .row .col-lg-4:hover p {
+  color: #fff;
+}
+.arrival-date .row .col-lg-4.bg p {
+  color: #fff;
+}
+
+.arrival-date .col-lg-4.bg {
+  background-color: #ff8514;
+}
+.accommodation-type img {
+  width: 120px;
+}
+.accommodation-type .plan-trip-img {
+  text-align: center;
+  justify-content: center;
+}
+.accommodation-type .plan-trip-img p {
+  color: #000;
+  text-align: center;
+  padding-top: 20px;
+  font-weight: 600;
+}
+
+.accommodation-type .col-lg-2 {
+  transition: 0.4s;
+  cursor: pointer;
+  padding: 30px;
+  margin-top: 40px;
+}
+.accommodation-type .col-lg-2:hover {
+  background-color: #ff8514;
+}
+.accommodation-type .col-lg-2 .plan-trip-img i {
+  transition: 0.4s;
+}
+.accommodation-type .col-lg-2 .plan-trip-img p {
+  transition: 0.4s;
+}
+.accommodation-type .col-lg-2:hover .plan-trip-img i {
+  color: #fff;
+}
+.accommodation-type .col-lg-2 .plan-trip-img p {
+  transition: 0.4s;
+}
+.accommodation-type .col-lg-2:hover .plan-trip-img p {
+  color: #fff;
+}
+.accommodation-type .col-lg-2.bg .plan-trip-img p {
+  color: #fff;
+}
+.accommodation-type .col-lg-2.bg .plan-trip-img i {
+  color: #fff;
+}
+.accommodation-type .col-lg-2.bg {
+  background-color: #ff8514;
+}
+.accommodation-type .acco-details {
+  visibility: hidden;
+  opacity: 0;
+  height: 0;
+}
+.accommodation-type .acco-first.show {
+  visibility: visible;
+  opacity: 1;
+  height: 100%;
+}
+
+.budget-wrapper i {
+  color: #ff8514;
+  font-size: 60px;
+  margin-right: 30px;
+}
+.budget-wrapper p {
+  color: #000;
+}
+
+.budget #range {
+  width: 100% !important;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: center;
+}
+.budget label {
+  width: 100%;
+}
+.budget-wrapper img {
+  width: 60px;
+  margin-right: 30px;
+}
+.budget-wrapper h3 {
+  color: #000;
+  text-align: center;
+}
+.budget-wrapper .row .col-lg-6 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  margin-bottom: 50px;
+  margin-top: 40px;
+  cursor: pointer;
+}
+.budget-wrapper .row .col-lg-6:hover {
+  background-color: #ff8514;
+  transition: 0.4s ease-in-out;
+}
+.budget-wrapper .row .col-lg-6.bg {
+  background-color: #ff8514;
+}
+.budget-wrapper .row .col-lg-6 .image-contents i {
+  transition: 0.4s;
+}
+.budget-wrapper .row .col-lg-6:hover .image-contents i {
+  color: #fff;
+}
+.budget-wrapper .row .col-lg-6.bg .image-contents i {
+  color: #fff;
+}
+.budget-wrapper .row .col-lg-6 p {
+  transition: 0.4s;
+}
+.budget-wrapper .row .col-lg-6:hover p {
+  color: #fff;
+}
+.budget-wrapper .row .col-lg-6.bg p {
+  color: #fff;
+}
+.budget-wrapper .row .col-lg-6.bg h3 {
+  color: #fff !important;
+}
+.form-last .form-check label {
+  font-size: 16px;
+}
+.form-last .form-check-input {
+  position: absolute;
+  margin-top: 1rem !important;
+}
+.form-last h3 {
+  color: #000;
+  font-size: 18px;
+  font-weight: 600;
+}
+.form-last label {
+  font-size: 16px;
+  color: #000;
+}
+.form-last .form-group {
+  margin-top: 20px;
+}
+.accommodation-type .select-texts {
+  display: none;
+  text-align: center;
+}
+.accommodation-type .select-texts span {
+  font-size: 18px;
+}
+.accommodation-type .select-texts.show {
+  display: block;
+}
+
+@media only screen and (max-width: 991px) {
+  .plan-sections {
+    padding: 0 20px 30px 20px;
+  }
+  .form-card {
+    padding: 0;
+  }
+  #progressbar li {
+    width: 33.33%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  h3 {
+    font-size: 1.3rem;
+  }
+  .arrival-date .plan-trip-img {
+    justify-content: left;
+  }
+}
+@media only screen and (max-width: 567px) {
+  #progressbar li {
+    list-style-type: none;
+    font-size: 10px;
+  }
+}
