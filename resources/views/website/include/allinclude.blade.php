@@ -7,7 +7,7 @@
    @include('website.home.features')
    @include('website.home.destination')
    @include('website.home.counter')
-   @include('website.home.flight')
+   @include('website.home.category')
    @include('website.home.hotel')
    @include('website.home.video')
    @include('website.components.banner')

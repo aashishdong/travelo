@@ -224,3 +224,4 @@ Route::post('tripreview', [App\Http\Controllers\FrontController::class, 'reviews
 
 
 require __DIR__ . '/website.php';
+require __DIR__ . '/website1.php';

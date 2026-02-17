@@ -17,26 +17,23 @@ class WebsiteController extends Controller
 
           $data['destinations'] = Destination::get();
           $data['categories'] = Category::get();
-          $data['tours'] = Tour::where('highlight', 1)->get();
+          $data['tours'] = Tour::get();
           $data['blogs'] = Blog::get();
           $data['testimonials'] = Testimonial::get();
           $data['teams'] = Team::get();
           return view('website.extend.home', $data);
      }
-     public function category_show($id)
-     {
-
-          $tours = Tour::whereJsonContains('categories_id', (string) $id)->get();
-          //   dd($tours);
-
-
-          return view('website.category.categoryshow', compact('tours'));
+     public function category_show($id){
+          // dd($id);
+          $cs=Category::findorfail($id);
+          return view('website.category.categoryshow',compact('cs'));
      }
-
-     // public function blog_show($id){
-     //      $data['bs']=Blog::findorfail($id);
-     //      return view('website.blog.showblog',$data);
-     // }
+     public function tour_show($id)
+     {
+          // dd($id);
+         $ts = Tour::findorfail($id);
+          return view('website.tour.show', compact('ts'));
+     }
      public function home_one()
      {
           return view('website.extend.home-one');
@@ -57,5 +54,9 @@ class WebsiteController extends Controller
      {
           $vs = Destination::findorfail($id);
           return view('website.destination.destination-show', compact('vs'));
+     }
+     public function blog_show($id){
+          $bs = Blog::findorfail($id);
+          return view('website.blog.showblog',compact('bs'));
      }
 }

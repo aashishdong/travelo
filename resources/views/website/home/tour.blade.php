@@ -1,59 +1,46 @@
-<!-- tour area -->
-        <div class="tour-area py-120">
+<!-- flight area -->
+        <div class="flight-area py-120">
             <div class="container">
                 <div class="row">
-                    <div class="col-lg-12 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
-                        <div class="site-heading-inline mb-50">
-                            <div>
-                                <span class="site-title-tagline"><i class="far fa-plane"></i> Blogs</span>
-                                <h2 class="site-title">Our Most Popular Blogs</h2>
-                            </div>
-                            <div class="filter-controls">
-                                <ul class="filter-btns">
-                                    <li class="active" data-filter="*">All Blogs</li>
-                                </ul>
-                            </div>
+                    <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-plane"></i> Tour</span>
+                            <h2 class="site-title">Our Most Popular Tours</h2>
                         </div>
                     </div>
                 </div>
-                <div class="row filter-box">
-                    
-                    
-                    @foreach ($blogs as $blog)
-                    <div class="col-md-6 col-lg-4 col-xl-3 filter-item cat1">
-                        <div class="tour-item">
-                            <div class="tour-img">
-                                <span class="badge badge-discount">25% Save</span>
-                                <img src="assets/website/img/tour/01.jpg" alt="">
-                                <a href="#" class="add-wishlist"><i class="far fa-heart"></i></a>
-                            </div>
-                            <div class="tour-content">
-                                <div class="tour-top">
-                                    <a href="#" class="tour-category"><i class="far fa-tag"></i> Historical</a>
-                                    <span class="tour-place"><i class="far fa-earth-americas"></i> 10 Places</span>
-                                </div>
-                                <h4 class="tour-title"><a href="tour-single.html">{{($blog->title)}}</a></h4>
-                                <p><i class="far fa-location-dot"></i> 25/B Milford Road, New York</p>
-                                <div class="hotel-rate">
-                                    <span class="badge"><i class="far fa-star"></i> 5.0</span>
-                                    <span class="hotel-rate-type">Excellent</span>
-                                    <span class="hotel-rate-review">(2.5k Reviews)</span>
-                                </div>
-                                <div class="tour-duration"><i class="far fa-clock"></i> 5 Days 4 Nights Trip</div>
-                                <div class="tour-bottom">
-                                    <div class="tour-price">
-                                        From <span>$500</span>
+                <div class="row align-items-center">
+                    @foreach ($tours as $tour)
+                        @if($tour->highlight == 1)
+
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s">
+                                    <a href="#" class="add-wishlist"><i class="far fa-heart"></i></a>
+                                    <div class="flight-img">
+                                        <img src="{{ asset('storage/' . $tour->image) }}" alt="">
                                     </div>
-                                    <div class="tour-text-btn">
-                                        <a href="tour-single.html">See More <i class="fas fa-arrow-right"></i></a>
+                                    <div class="flight-content">
+                                        <div class="flight-title">
+                                            <div class="flight-title-info">
+                                                <img src="{{ asset($tour->image) }}" alt="">
+                                                <h4><a href="#">{{$tour->title}} <i class="far fa-exchange"></i></a></h4>
+                                            </div>
+                                        </div>
+                                        <div class="flight-bottom">
+                                            <div class="flight-text-btn">
+                                                <a href="{{route('tour_show', $tour->id)}}">See Details <i class="fas fa-arrow-right"></i></a>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
+                        @endif
                     @endforeach
                    
+                    <div class="text-center mt-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s">
+                        <a href="flight-grid.html" class="theme-btn">Discover More<i
+                                class="fas fa-arrow-circle-right"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
-        <!-- tour area end -->

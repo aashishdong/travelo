@@ -1,73 +1,43 @@
-@extends('website.app')
-@section('content')
+<div class="site-breadcrumb" style="background: url('{{ asset('assets/website/img/breadcrumb/01.jpg') }}')">
 
-
-<div class="site-breadcrumb" style="background: url(assets/img/breadcrumb/01.jpg)">
-            <div class="container">
-                <h2 class="breadcrumb-title">Our Tour</h2>
-                <ul class="breadcrumb-menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li class="active">Our Tour</li>
-                </ul>
-            </div>
-        </div>
-        <div class="blog-area py-120">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6 mx-auto wow fadeInDown" data-wow-duration="1s" data-wow-delay=".25s" style="visibility: visible; animation-duration: 1s; animation-delay: 0.25s; animation-name: fadeInDown;">
-                        <div class="site-heading text-center">
-                            <span class="site-title-tagline"><i class="far fa-plane"></i> Our Tour</span>
-                            <h2 class="site-title">Our Latest Tour &amp; News</h2>
+    <div class="container">
+        <h2 class="breadcrumb-title">Flight Single</h2>
+        <ul class="breadcrumb-menu">
+            <li><a href="index.html">Home</a></li>
+            <li class="active">Flight Single</li>
+        </ul>
+    </div>
+</div>
+<div class="hotel-single py-120">
+    <div class="container">
+        <div class="listing-wrapper">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="listing-content">
+                        <div class="listing-slider owl-carousel owl-theme owl-loaded owl-drag">
+                            <div class="owl-nav"><button type="button" role="presentation" class="owl-prev"><i
+                                        class="far fa-long-arrow-left"></i></button><button type="button"
+                                    role="presentation" class="owl-next"><i
+                                        class="far fa-long-arrow-right"></i></button></div>
+                            <div class="owl-dots disabled"></div>
                         </div>
-                    </div>
-                </div>
-                <div class="row">
-                    @foreach ($tours as $tour )
-                        
-                    <div class="col-md-6 col-lg-4">
-                        <div class="blog-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s" style="visibility: visible; animation-duration: 1s; animation-delay: 0.25s; animation-name: fadeInUp;">
-                            <span class="blog-date">August 25, 2025</span>
-                            <div class="blog-item-img">
-                                <img src="assets/img/blog/01.jpg" alt="Thumb">
+                        <div class="listing-header">
+                            <div class="listing-header-info">
+                                <img src="{{ asset('storage/' . $cs->image) }}" alt="thumb">
+
+                                <h4 class="listing-title">{{ $cs->title }}</h4>
+                                <p class="listing-stop">One Way Trip <span class="badge">1 Stop</span></p>
                             </div>
-                            <div class="blog-item-info">
-                                <div class="blog-item-meta">
-                                    <ul>
-                                        <li><a href="#"><i class="far fa-user-circle"></i> By Alicia Davis</a></li>
-                                        <li><a href="#"><i class="far fa-comments"></i> 25.5k Comments</a></li>
-                                    </ul>
-                                </div>
-                                <h4 class="blog-title">
-                                    <a href="blog-single.html">{{($tour->title)}}</a>
-                                </h4>
-                                <a class="theme-btn mt-3" href="blog-single.html">Read More <i class="fas fa-arrow-circle-right"></i></a>
+                            <div class="listing-rate">
+                                <span class="badge"><i class="far fa-star"></i> 5.0</span>
+                                <span class="listing-rate-type">Excellent</span>
+                                <span class="listing-rate-review">(2.5k Reviews)</span>
                             </div>
                         </div>
-                    </div>
-                    @endforeach
-                  
-                </div>
-                <!-- pagination -->
-                <div class="pagination-area">
-                    <div aria-label="Page navigation example">
-                        <ul class="pagination">
-                            <li class="page-item">
-                                <a class="page-link" href="#" aria-label="Previous">
-                                    <span aria-hidden="true"><i class="far fa-angle-double-left"></i></span>
-                                </a>
-                            </li>
-                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
-                            <li class="page-item"><a class="page-link" href="#">2</a></li>
-                            <li class="page-item"><a class="page-link" href="#">3</a></li>
-                            <li class="page-item">
-                                <a class="page-link" href="#" aria-label="Next">
-                                    <span aria-hidden="true"><i class="far fa-angle-double-right"></i></span>
-                                </a>
-                            </li>
-                        </ul>
+
                     </div>
                 </div>
-                <!-- pagination end -->
             </div>
         </div>
-@endsection
+    </div>
+</div>

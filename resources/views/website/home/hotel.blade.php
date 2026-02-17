@@ -33,7 +33,7 @@
                                             Night</span></span>
                                 </div>
                                 <div class="hotel-text-btn">
-                                    <a href="{{route('category_show' , $category->id)}}">See Details <i class="fas fa-arrow-right"></i></a>
+                                    {{-- <a href="{{route('category_show' , $category->id)}}">See Details <i class="fas fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
