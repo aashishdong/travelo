@@ -10,6 +10,7 @@
                 </div>
                 <div class="row align-items-center">
                     @foreach ($categories as $category)
+                    {{-- {{dd($category->destination)}} --}}
                         
                     <div class="col-md-6 col-lg-4 col-xl-3">
                         <div class="flight-item wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s" style="visibility: visible; animation-duration: 1s; animation-delay: 0.25s; animation-name: fadeInUp;">
@@ -21,7 +22,7 @@
                                 <div class="flight-title">
                                     <div class="flight-title-info">
                                         <img src="assets/img/flight/airline-1.png" alt="">
-                                        <h4><a href="#">New York <i class="far fa-exchange"></i> Los Angeles</a></h4>
+                                        <h4><a href="#">{{$category->title}} <i class="far fa-exchange"></i> {{$category->destination_id ?? ''}}</a></h4>
                                     </div>
                                     <p class="flight-date"><i class="far fa-calendar-days"></i> Aug 01, 2025 - Aug 30,
                                         2025</p>

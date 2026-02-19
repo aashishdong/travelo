@@ -1,7 +1,12 @@
 <?php
 
 return [
+    // config/app.php - Add this to the 'providers' array
 
+'providers' => [
+    // Other Service Providers...
+    App\Providers\NavigationServiceProvide::class,
+],
     /*
     |--------------------------------------------------------------------------
     | Application Name

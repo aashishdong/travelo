@@ -1335,3 +1335,37 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+create table navigation_menus(`name`, `url`, `parent_id`, `order`, `is_active`, `icon`, `created_at`, `updated_at`)
+-- Run this in phpMyAdmin SQL tab after migration
+
+-- First, insert main menus (parent_id = NULL)
+INSERT INTO `navigation_menus` (`name`, `url`, `parent_id`, `order`, `is_active`, `icon`, `created_at`, `updated_at`) VALUES
+('Home', '/', NULL, 1, 1, 'fa-solid fa-home', NOW(), NOW()),
+('Flight', '#', NULL, 2, 1, 'fa-solid fa-plane', NOW(), NOW()),
+('Hotel', '/hotel', NULL, 3, 1, 'fa-solid fa-hotel', NOW(), NOW()),
+('Pages', '#', NULL, 4, 1, 'fa-solid fa-file', NOW(), NOW()),
+('Activity', '/activity', NULL, 5, 1, 'fa-solid fa-person-hiking', NOW(), NOW()),
+('Car', '/car', NULL, 6, 1, 'fa-solid fa-car', NOW(), NOW()),
+('Cruise', '/cruise', NULL, 7, 1, 'fa-solid fa-ship', NOW(), NOW()),
+('Tour', '/tour', NULL, 8, 1, 'fa-solid fa-map', NOW(), NOW()),
+('Contact', '/contact', NULL, 9, 1, 'fa-solid fa-envelope', NOW(), NOW());
+
+-- Get the ID of Flight menu (usually 2)
+-- Insert Flight dropdown items (parent_id = 2)
+INSERT INTO `navigation_menus` (`name`, `url`, `parent_id`, `order`, `is_active`, `icon`, `created_at`, `updated_at`) VALUES
+('Flight Grid', '/flight-grid', 2, 1, 1, 'fa-solid fa-table-cells', NOW(), NOW()),
+('Flight List', '/flight-list', 2, 2, 1, 'fa-solid fa-list', NOW(), NOW()),
+('Flight Full Width', '/flight-full-width', 2, 3, 1, 'fa-solid fa-maximize', NOW(), NOW()),
+('Flight Details', '/flight-details', 2, 4, 1, 'fa-solid fa-circle-info', NOW(), NOW()),
+('Flight Booking', '/flight-booking', 2, 5, 1, 'fa-solid fa-calendar-check', NOW(), NOW()),
+('Flight Search Result', '/flight-search', 2, 6, 1, 'fa-solid fa-magnifying-glass', NOW(), NOW()),
+('Add Flight', '/add-flight', 2, 7, 1, 'fa-solid fa-plus', NOW(), NOW());
+
+-- Get the ID of Pages menu (usually 4)
+-- Insert Pages dropdown items (parent_id = 4)
+INSERT INTO `navigation_menus` (`name`, `url`, `parent_id`, `order`, `is_active`, `icon`, `created_at`, `updated_at`) VALUES
+('About Us', '/about', 4, 1, 1, 'fa-solid fa-info-circle', NOW(), NOW()),
+('FAQ', '/faq', 4, 2, 1, 'fa-solid fa-question-circle', NOW(), NOW()),
+('Terms & Conditions', '/terms', 4, 3, 1, 'fa-solid fa-file-contract', NOW(), NOW()),
+('Privacy Policy', '/privacy', 4, 4, 1, 'fa-solid fa-shield', NOW(), NOW());

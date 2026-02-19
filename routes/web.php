@@ -1,5 +1,7 @@
 <?php
 
+use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 @include 'routes2.php';
 
@@ -224,4 +226,6 @@ Route::post('tripreview', [App\Http\Controllers\FrontController::class, 'reviews
 
 
 require __DIR__ . '/website.php';
-require __DIR__ . '/website1.php';
+require __DIR__ . '/website2.php';
+require __DIR__ . '/form.php';
+

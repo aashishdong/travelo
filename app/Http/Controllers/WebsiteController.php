@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use App\Models\Blog;
 use App\Models\Category;
 use App\Models\Destination;
+use App\Models\FlightMenu;
+use App\Models\NavigationMenu;
 use App\Models\Team;
 use App\Models\Testimonial;
 use App\Models\Tour;
@@ -12,26 +14,37 @@ use Illuminate\Http\Request;
 
 class WebsiteController extends Controller
 {
+     // public function index()
+     // {
+     //      // dd('da');
+     //      $data['destinations'] = Destination::get();
+     //      $data['categories'] = Category::get();
+     //      $data['tours'] = Tour::get();
+     //      $data['blogs'] = Blog::get();
+     //      $data['testimonials'] = Testimonial::get();
+     //      $data['teams'] = Team::get();
+     //      $data['navigation_menus'] = NavigationMenu::get();
+
+     //      // return view('website.extend.home', $data);
+     //      return view('website.try',$data);
      public function index()
      {
-
-          $data['destinations'] = Destination::get();
-          $data['categories'] = Category::get();
-          $data['tours'] = Tour::get();
-          $data['blogs'] = Blog::get();
-          $data['testimonials'] = Testimonial::get();
-          $data['teams'] = Team::get();
-          return view('website.extend.home', $data);
+          $data['flightMenus'] = FlightMenu::where('parent_id', 2)->where('is_active', 1)->get();
+          $data['navbars'] = NavigationMenu::whereNull('parent_id')->where('is_Active',1)->get();
+// where('parent_id', null)->where('is_active', 1)->
+          return view('website.try', $data);
      }
-     public function category_show($id){
+
+     public function category_show($id)
+     {
           // dd($id);
-          $cs=Category::findorfail($id);
-          return view('website.category.categoryshow',compact('cs'));
+          $cs = Category::findorfail($id);
+          // return view('website.category.categoryshow',compact('cs'));
      }
      public function tour_show($id)
      {
           // dd($id);
-         $ts = Tour::findorfail($id);
+          $ts = Tour::findorfail($id);
           return view('website.tour.show', compact('ts'));
      }
      public function home_one()
@@ -50,13 +63,19 @@ class WebsiteController extends Controller
      {
           return view('website.extend.home-activity');
      }
+     public function destination()
+     {
+          $data['destinations'] = Destination::get();
+          return view('website.destination.index', $data);
+     }
      public function destination_show($id)
      {
-          $vs = Destination::findorfail($id);
-          return view('website.destination.destination-show', compact('vs'));
+          $ds = Destination::findorfail($id);
+          return view('website.destination.show', compact('ds'));
      }
-     public function blog_show($id){
+     public function blog_show($id)
+     {
           $bs = Blog::findorfail($id);
-          return view('website.blog.showblog',compact('bs'));
+          return view('website.blog.show', compact('bs'));
      }
 }

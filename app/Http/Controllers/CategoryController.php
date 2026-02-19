@@ -43,6 +43,7 @@ class CategoryController extends Controller
                 "dataSrc" => "response",
             ],
         ];
+        // dd($data);
         return view('category.index', $data);
     }
 
@@ -80,6 +81,7 @@ class CategoryController extends Controller
         $data['iTotalDisplayRecords'] = $alldata_count;
         $data['response']             = $array;
         // $data['iTotalDisplayRecords'] = 2;
+        // dd($data);
         return json_encode($data);
     }
 

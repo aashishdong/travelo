@@ -40,7 +40,12 @@
                         </div>
                     @endforeach
 
+                   
                 </div>
-            </div>
+            </div> <div class="text-center mt-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay=".25s"
+                        style="visibility: visible; animation-duration: 1s; animation-delay: 0.25s; animation-name: fadeInUp;">
+                        <a href="{{route('destination.index')}}" class="theme-btn">Discover More<i
+                                class="fas fa-arrow-circle-right"></i></a>
+                    </div>
         </div>
         <!-- destination area end -->

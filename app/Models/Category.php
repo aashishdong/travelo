@@ -18,6 +18,9 @@ class Category extends Model
     public function childCategories(){
         return $this->hasMany(Category::class,'parent_id','id');
     }
+    public function destination(){
+        return $this->belongsTo(Destination::class);
+    }
 
     
 }
