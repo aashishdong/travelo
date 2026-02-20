@@ -13,7 +13,6 @@ class FlightMenu extends Model
     protected $fillable = ['name',
     'url',
     'parent_id',
-    'order',
     'is_active',
     'icon'];
 }

@@ -279,34 +279,21 @@
             <!-- Navigation Menu -->
             <div class="collapse navbar-collapse" id="navbarMain">
                 <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-                    <!-- HOME (no dropdown) -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="/">
-                            <i class="fas fa-home"></i> Home
-                        </a>
-                    </li>
-
                     <!-- FLIGHT (WITH DROPDOWN FROM DATABASE - 7 ITEMS) -->
-                    @foreach ($navbars->take(5) as $navbar)
-                  
+                    @foreach ($navbars->take(9) as $navbar)
                         <li class="nav-item dropdown">
-                            <a class="nav-link {{ isset($navbar->flight_menu)  && count($navbar->flight_menu)==0 ? '' : ' dropdown-toggle' }}"
-                                href="#" id="flightDropdown" role="button"
-                                data-bs-toggle="dropdown" aria-expanded="false">
-                    
-                                <i class="fas fa-plane" ></i> {{$navbar->name}} 
+                            <a class="nav-link {{ isset($navbar->flight_menu) && count($navbar->flight_menu) == 0 ? '' : ' dropdown-toggle' }}"
+                                href="#" id="flightDropdown" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <i class="{{ $navbar->icon }}"></i> {{ $navbar->name }}
                             </a>
-                            
-                            <ul class="{{count($navbar->flight_menu) == 0 ? 'd-none' : "dropdown-menu"}}" aria-labelledby="flightDropdown">
-                                @foreach ($navbar->flight_menu as  $menu)
-
-                                    
-                                <li><a class="dropdown-item" href="/flight-grid"><i class="fas fa-th"></i>{{$menu->name}}</a>
-                                </li>
+                            <ul class="{{ count($navbar->flight_menu) == 0 ? 'd-none' : 'dropdown-menu' }}"
+                                aria-labelledby="flightDropdown">
+                                @foreach ($navbar->flight_menu as $menu)
+                                    <li><a class="dropdown-item" href="/flight-grid"><i
+                                                class="fas fa-th"></i>{{ $menu->name }}</a>
+                                    </li>
                                 @endforeach
-
-
-
                             </ul>
                         </li>
                     @endforeach

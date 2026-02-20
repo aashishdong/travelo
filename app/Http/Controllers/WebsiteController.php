@@ -6,15 +6,16 @@ use App\Models\Blog;
 use App\Models\Category;
 use App\Models\Destination;
 use App\Models\FlightMenu;
+use App\Models\FlightMenuu as ModelsFlightMenuu;
 use App\Models\NavigationMenu;
+use App\Models\NavigationMenuu as ModelsNavigationMenuu;
 use App\Models\Team;
 use App\Models\Testimonial;
 use App\Models\Tour;
-use Illuminate\Http\Request;
 
 class WebsiteController extends Controller
-{
-     // public function index()
+{   
+// public function index()
      // {
      //      // dd('da');
      //      $data['destinations'] = Destination::get();
@@ -27,12 +28,16 @@ class WebsiteController extends Controller
 
      //      // return view('website.extend.home', $data);
      //      return view('website.try',$data);
-     public function index()
+     // $data['flightMenus'] = FlightMenu::where('parent_id', 2)->where('is_active', 1)->get();
+     // $data['navbars'] = NavigationMenu::whereNull('parent_id')->where('is_Active', 1)->get();
+     // // where('parent_id', null)->where('is_active', 1)->
+// }
+public function index()
      {
-          $data['flightMenus'] = FlightMenu::where('parent_id', 2)->where('is_active', 1)->get();
-          $data['navbars'] = NavigationMenu::whereNull('parent_id')->where('is_Active',1)->get();
-// where('parent_id', null)->where('is_active', 1)->
-          return view('website.try', $data);
+          $data['flightMenus']=ModelsFlightMenuu::where('parent_id',1)->where('is_active',1)->get();
+          $data['navigationMenus']=ModelsNavigationMenuu::wherenull('parent_id')->where('is_active',1)->get();
+
+          return view('website.try2', $data);
      }
 
      public function category_show($id)

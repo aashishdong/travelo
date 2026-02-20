@@ -237,33 +237,33 @@ return [
         ],
 
         // Sidebar items:
-        // [
-        //     'type' => 'sidebar-menu-search',
-        //     'text' => 'search',
-        // ],
-        // [
-        //     'text' => 'blog',
-        //     'url'  => 'admin/blog',
-        //     'can'  => 'manage-blog',
-        // ],
-        // [
-        //     'text'        => 'pages',
-        //     'url'         => 'admin/pages',
-        //     'icon'        => 'far fa-fw fa-file',
-        //     'label'       => 4,
-        //     'label_color' => 'success',
-        // ],
-        // ['header' => 'account_settings'],
-        // [
-        //     'text' => 'profile',
-        //     'url'  => 'admin/settings',
-        //     'icon' => 'fas fa-fw fa-user',
-        // ],
-        // [
-        //     'text' => 'change_password',
-        //     'url'  => 'admin/settings',
-        //     'icon' => 'fas fa-fw fa-lock',
-        // ],
+        [
+            'type' => 'sidebar-menu-search',
+            'text' => 'search',
+        ],
+        [
+            'text' => 'blog',
+            'url'  => 'admin/blog',
+            'can'  => 'manage-blog',
+        ],
+        [
+            'text'        => 'pages',
+            'url'         => 'admin/pages',
+            'icon'        => 'far fa-fw fa-file',
+            'label'       => 4,
+            'label_color' => 'success',
+        ],
+        ['header' => 'account_settings'],
+        [
+            'text' => 'profile',
+            'url'  => 'admin/settings',
+            'icon' => 'fas fa-fw fa-user',
+        ],
+        [
+            'text' => 'change_password',
+            'url'  => 'admin/settings',
+            'icon' => 'fas fa-fw fa-lock',
+        ],
         [
             'text'    => 'Destination',
             'icon'    => 'fas fa-fw fa-globe',
@@ -303,6 +303,39 @@ return [
                     'text' => 'List',
                     'shift'   => 'ml-4',
                     'url'  => 'admin/destinations/list',
+                ],
+            ],
+        ],
+         [
+            'text'    => 'Flights',
+            'icon'    => ' fas fa-fw fa-plane ',
+            'submenu' => [
+                [
+                    'text' => 'Create',
+                    'shift'   => 'ml-4',
+                    'url'  => 'admin/flights/create',
+                    'active' => ['regex:@^admin/categories/edit/[0-9]+$@'],
+                ],
+                [
+                    'text' => 'List',
+                    'shift'   => 'ml-4',
+                    'url'  => 'admin/flights/list',
+                ],
+            ],
+        ],
+        [
+            'text'    => 'Navigation',
+            'icon'    => ' fas fa-fw fa-jelly-duo fa-regular fa-bars',
+            'submenu' => [
+                [
+                    'text' => 'Create',
+                    'shift'   => 'ml-4',
+                    'url'  => 'admin/navigation/create',
+                ],
+                [
+                    'text' => 'List',
+                    'shift'   => 'ml-4',
+                    'url'  => 'admin/navigations/list',
                 ],
             ],
         ],

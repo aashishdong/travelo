@@ -17,8 +17,7 @@ class CreateFlightMenusTable extends Migration
             $table->id();
             $table->string('name');           // Menu name (Home, Flight, etc.)
             $table->string('url');             // URL link
-            $table->unsignedBigInteger('parent_id')->nullable(); // NULL for main menus, has ID for dropdown items
-            $table->integer('order')->default(0);
+            $table->unsignedBigInteger('parent_id')->nullable(); // NULL for main menus, has ID for dropdown itemsk
             $table->boolean('is_active')->default(true);
             $table->string('icon');
             $table->timestamps();

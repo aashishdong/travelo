@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\FlightController;
+use App\Http\Controllers\NavigationController;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
@@ -77,7 +79,22 @@ Route::prefix('admin')->middleware(['auth'])->group(function () {
      Route::get('tour/fixed_departure_date/delete/{id}', [App\Http\Controllers\TourController::class, 'fixeddeparturesDelete'])->name('admin.tours.fixeddepartures.delete');
      Route::get('tour/changehighlight', [App\Http\Controllers\TourController::class, 'changehighlight'])->name('admin.tour.hightlight');
 
-    
+    //FLIGHT
+    Route::get('flights/list',[FlightController::class,'index'])->name('admin.flight');
+    Route::get('flights/create',[FlightController::class,'create'])->name('admin.flights.create');
+    Route::post('flights/store',[FlightController::class,'store'])->name('admin.flights.store');
+    Route::get('flights/edit/{id}',[FlightController::class,'edit'])->name('admin.flights.edit');
+    Route::post('flights/update/{id}',[FlightController::class,'update'])->name('admin.flights.update');
+
+
+
+
+
+
+
+    //Navigation
+    Route::get('navigations/list',[NavigationController::class,'index'])->name('admin.navigation');
+    Route::get('navigation/create',[NavigationController::class,'create'])->name('admin.navigation.create');
 
     //blog
     Route::get('blog/create', [App\Http\Controllers\BlogController::class, 'create'])->name('admin.blog.create');
